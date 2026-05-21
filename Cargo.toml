@@ -1,0 +1,23 @@
+[package]
+name = "ipot-demo"
+version = "0.1.0"
+edition = "2024"
+
+[dev-dependencies]
+criterion = "0.5"
+
+[[bench]]
+name = "ipot_bench"
+harness = false
+
+[dependencies]
+ndarray = { version = "0.17.2", features = ["rayon"] }
+num-complex = "0.4.6"
+rand = "0.10.1"
+rand_distr = "0.6.0"
+
+[profile.release]
+lto = "fat"
+codegen-units = 1
+panic = "abort"
+

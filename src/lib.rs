@@ -1,3 +1,5 @@
+extern crate openblas_src;
+
 use ndarray::{Array1, Array2, ShapeBuilder, azip, par_azip};
 use num_complex::Complex64;
 use rand_distr::{Distribution, StandardNormal};

@@ -11,10 +11,11 @@ name = "ipot_bench"
 harness = false
 
 [dependencies]
-ndarray = { version = "0.17.2", features = ["rayon"] }
+ndarray = { version = "0.17.2", features = ["rayon", "blas"] }
 num-complex = "0.4.6"
 rand = "0.10.1"
 rand_distr = "0.6.0"
+openblas-src = { version = "0.10", features = ["cblas", "static"] }
 
 [profile.release]
 lto = "fat"
